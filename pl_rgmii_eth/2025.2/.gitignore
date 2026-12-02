@@ -1,0 +1,19 @@
+# Vivado project folders that the agent creates, for example vivado_2025_2/
+vivado_*/
+
+# PetaLinux build folders that the agent creates, for example petalinux/petalinux_2025_2/
+petalinux_*/
+
+# Vivado logs, journals, and temporary files
+*.jou
+*.log
+*.str
+vivado_pid*.zip
+.Xil/
+.vivado-ai/
+
+# Local agent test runs
+agent_run*/
+
+# Backup copies
+*.bak*
