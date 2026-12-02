@@ -179,5 +179,12 @@ For the inputs, the build flow, the device tree, and the output files, see
 tested yet.
 
 
-Release notes:
-v1 - Initial Release
+
+## Release notes
+
+### v1
+
+- Initial release.
+
+### v1.1
+- Added block design pdf [`bd.pdf`](vivado/bd.pdf). 
